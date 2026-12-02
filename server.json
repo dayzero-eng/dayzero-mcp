@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dayzero-eng/dayzero-accounting",
+  "title": "DayZero Accounting",
+  "description": "AI-native accounting MCP server: books, bank rec, invoices, bills, inventory, close & reports.",
+  "websiteUrl": "https://www.ondayzero.com/docs/guides/mcp",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/dayzero-eng/dayzero-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mcp.ondayzero.com/static/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ondayzero.com/mcp"
+    }
+  ]
+}

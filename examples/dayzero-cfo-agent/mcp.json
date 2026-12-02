@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dayzero-demo": {
+      "type": "http",
+      "url": "https://mcp.ondayzero.com/mcp/demo"
+    },
+    "dayzero": {
+      "type": "http",
+      "url": "https://mcp.ondayzero.com/mcp"
+    }
+  }
+}
